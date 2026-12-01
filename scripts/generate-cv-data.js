@@ -1,5 +1,6 @@
 import fs from 'fs/promises';
 import path from 'path';
+import { pathToFileURL } from 'url';
 import matter from 'gray-matter';
 
 const root = path.resolve('experiences');
@@ -30,12 +31,17 @@ async function loadFolder(folderPath) {
   return content;
 }
 
-async function main() {
+export async function generateCvData() {
   const cvContent = await loadFolder(root);
   const outputPath = path.resolve('src/data/cv-content.json');
-  
+
   await fs.writeFile(outputPath, JSON.stringify(cvContent, null, 2));
   console.log(`Generated ${outputPath}`);
 }
 
-main().catch(console.error);
+if (import.meta.url === pathToFileURL(process.argv[1]).href) {
+  generateCvData().catch((error) => {
+    console.error(error);
+    process.exitCode = 1;
+  });
+}

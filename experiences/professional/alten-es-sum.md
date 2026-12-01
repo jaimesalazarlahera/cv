@@ -7,9 +7,13 @@ company: Alten Spain
 location: Madrid, España
 people: 4
 ---
+- Desarrollo para el cliente de **servicios FastAPI dockerizados** con la **Inteligencia Artificial de Azure** para la transcripción y generación de notas clínicas
+	- Orquestación de **instancias FastAPI**: ingesta, transcripción, y almacenaje de audio
+	- Procesamiento de fragmentos de audio: **websockets**, **NATS**, **MinIO**
 - Desarrollo para el cliente de unas **Azure Functions (Python) dockerizadas** integradas con la **Inteligencia Artificial de Azure** para la tramitación de subvenciones y tareas administrativas
 	- Liderazgo técnico del equipo de desarrollo
-	- Clasificación y extracción de datos de los documentos: **Azure Document Intelligence** **Azure Custom Vision**, **Azure OpenAI**
+	- Clasificación, extracción, y validación de datos de los documentos: **Azure Document Intelligence** **Azure Custom Vision**, **Azure OpenAI** (**pydantic-ai**) y un **DSL**
+	- Proxy inverso y microservicios (**Azure Container Apps**) con **auth JWT** y **auditoría**
 	- Uso avanzado y customización de **Pydantic**
 	- Desencadenadores de tipo HTTP and de colas con **Azure Storage Queues**
 	- Almacenaje de documentos y resultados en **Azure Blob Storage** y **Azure CosmosDB**

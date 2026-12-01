@@ -8,4 +8,4 @@ Dockerized Django app leveraging `django-ninja` and HTMX for a crypto trading bo
 - PostgresSQL for storing its configuration and orders placed
 - Chat via websockets (`django-channels`) with Groq and Ollama
 
-Dependency management with `uv` and CI/CD with GitHub Actions and `pytest`.
+Dependency management with `uv` and CI/CD with GitHub Actions, `ansible`, and `pytest`.

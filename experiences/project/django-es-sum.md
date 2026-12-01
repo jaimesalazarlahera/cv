@@ -8,4 +8,4 @@ App de Django Dockerizada aprovechando `django-ninja` y HTMX para un bot de trad
 - PostgresSQL para almacenar su configuración y órdenes puestas
 - Chat mediante websockets (`django-channels`) con Groq y Ollama
 
-Gestión de dependencias con `uv` y CI/CD con Github Actions y `pytest`.
+Gestión de dependencias con `uv` y CI/CD con Github Actions, `ansible`, y `pytest`.
